@@ -23,24 +23,7 @@
 ###  2. At C, draw CB of length 20 mm inclined at 120
 ###  3. With B as centre, BA 60mm, draw an arc to cut the horizontal at A. Join BA to complete the configuration diagram 
 ###  4. This experiment is done by virtual labs software.
-
-## Velocity diagram
-###  Scale: 10 m/s = 100 mm (say) 
-###  1. The fixed point C appears as a stationary point in the velocity diagram 
-###  2. Draw the vector bc of length 100 mm, perpendicular to the crank CB from the configuration diagram 
-###  3. At b, draw a projection line perpendicular to AB from the configuration diagram 
-###  4. Draw a horizontal at c, meeting the projection from b at a. join ca to complete the velocity diagram.
-Vxy=Velocity of x with respect to y
-
-Vx=Velocity of x with respect to ground
-
-Va=20 mm/s     ω3=0.17rad/s
-
-Vba=10.44 mm/s
-
-Vb=-14.31 mm/s
-
-Variables
+###  5. This stimulation is run by Visual labs software
 
 ## Output
 
