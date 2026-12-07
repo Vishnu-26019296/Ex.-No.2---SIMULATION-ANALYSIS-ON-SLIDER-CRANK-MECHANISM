@@ -20,7 +20,7 @@
 ###  Configuration diagram
 ###  Assume scale 1:10
 ###  1. Draw a horizontal line and locate C 
-###  2. At C, draw CB of length 20 mm inclined at 54
+###  2. At C, draw CB of length 20 mm inclined at 120
 ###  3. With B as centre, BA 60mm, draw an arc to cut the horizontal at A. Join BA to complete the configuration diagram 
 ###  4. This experiment is done by virtual labs software.
 
@@ -30,12 +30,18 @@
 ###  2. Draw the vector bc of length 100 mm, perpendicular to the crank CB from the configuration diagram 
 ###  3. At b, draw a projection line perpendicular to AB from the configuration diagram 
 ###  4. Draw a horizontal at c, meeting the projection from b at a. join ca to complete the velocity diagram.
+Vxy=Velocity of x with respect to y
+Vx=Velocity of x with respect to ground
+Va=20 mm/s     ω3=0.17rad/s
+Vba=10.44 mm/s
+Vb=-14.31 mm/s
+Variables
 
 ## Output
 
-<img width="983" height="650" alt="Screenshot 2026-12-06 202656" src="https://github.com/user-attachments/assets/83b06d04-36e3-44b0-bdc4-52b9997f9675" />
+<img width="981" height="649" alt="Screenshot 2026-12-07 205101" src="https://github.com/user-attachments/assets/4438954e-a7b3-4400-a745-36c3196f9ac1" />
 
-<img width="988" height="333" alt="Screenshot 2026-12-06 202713" src="https://github.com/user-attachments/assets/78ea3c8b-0c7a-40cc-b214-891e773478dc" />
+<img width="991" height="329" alt="Screenshot 2026-12-07 205120" src="https://github.com/user-attachments/assets/9fe4c4fc-7e28-4c98-8cb6-dd728de0610a" />
 
 ### Name: Vishnu S
 ### Register Number: 26019296 
