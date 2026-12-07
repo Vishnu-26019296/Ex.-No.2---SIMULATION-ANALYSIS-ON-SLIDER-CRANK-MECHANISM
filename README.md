@@ -44,4 +44,4 @@
 ### Register Number: 26019296 
 
 ## RESULT:
-### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
+### Thus the displacement analysis, Velocity analysis for the given slider crank mechanism is simulated.
