@@ -31,10 +31,15 @@
 ###  3. At b, draw a projection line perpendicular to AB from the configuration diagram 
 ###  4. Draw a horizontal at c, meeting the projection from b at a. join ca to complete the velocity diagram.
 Vxy=Velocity of x with respect to y
+
 Vx=Velocity of x with respect to ground
+
 Va=20 mm/s     ω3=0.17rad/s
+
 Vba=10.44 mm/s
+
 Vb=-14.31 mm/s
+
 Variables
 
 ## Output
