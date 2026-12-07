@@ -22,10 +22,7 @@
 ###  1. Draw a horizontal line and locate C 
 ###  2. At C, draw CB of length 20 mm inclined at 54
 ###  3. With B as centre, BA 60mm, draw an arc to cut the horizontal at A. Join BA to complete the configuration diagram 
-###  4. This experiment is done by virtual labs.
-
-<img width="983" height="650" alt="Screenshot 2026-12-06 202656" src="https://github.com/user-attachments/assets/83b06d04-36e3-44b0-bdc4-52b9997f9675" />
-
+###  4. This experiment is done by virtual labs software.
 
 ## Velocity diagram
 ###  Scale: 10 m/s = 100 mm (say) 
@@ -34,11 +31,11 @@
 ###  3. At b, draw a projection line perpendicular to AB from the configuration diagram 
 ###  4. Draw a horizontal at c, meeting the projection from b at a. join ca to complete the velocity diagram.
 
-<img width="988" height="333" alt="Screenshot 2026-12-06 202713" src="https://github.com/user-attachments/assets/78ea3c8b-0c7a-40cc-b214-891e773478dc" />
-
-
 ## Output
 
+<img width="983" height="650" alt="Screenshot 2026-12-06 202656" src="https://github.com/user-attachments/assets/83b06d04-36e3-44b0-bdc4-52b9997f9675" />
+
+<img width="988" height="333" alt="Screenshot 2026-12-06 202713" src="https://github.com/user-attachments/assets/78ea3c8b-0c7a-40cc-b214-891e773478dc" />
 
 ### Name: Vishnu S
 ### Register Number: 26019296 
